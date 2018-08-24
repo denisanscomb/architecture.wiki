@@ -13,6 +13,10 @@ pullingmachine(), deduper3() & cleanup() are all triggered every hour.
 
 Then at the iProcessor stage, if the event is labelled as a Non-Event or No Change, any non-labelled items with the source id of the event (source id is the unique email id of the source of the event) AND the same contact and account, are labelled Non-Event or No Change + "indexed1". 
 
+QA then adds QA and the label and 'indexed2' which is part of the function uHop2() which is in 003 cpQA2
+
+909 backfill for 1301 is a script that retro fixed labels that hadn't been added to the archives.
+
 
 
 
