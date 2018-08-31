@@ -1,5 +1,6 @@
 1. Archiving event data and generating reporting on it.
 
+
 All events are stored as strings in 1301 Data Storage. Lots of information is mapped to the event.
 Initially:
 User,Account,Contact,Snippet,URL,Label,Event Notes,BAU,IMPACT,Date,ID,Home,Individual LinkedIn,ACCOUNT SIZE,CONTACT TYPE,RELATIONSHIP TYPE,CONTACT TERRITORY,Source,,Last bMail,Label,Note,URL,Copy,Last Event,Label,Note,URL,Company,Contact Email,User Email,Role,User Story,,Pulled?,Archived?,,
