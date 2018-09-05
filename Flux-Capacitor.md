@@ -8,6 +8,5 @@ cristianindexalerts@gmail.com - pullMails3 (and deduper2 every hour is there but
 
 pullMails2() is run from denistest301116@gmail.com,  pullMails3() from cristianindexalerts@gmail.com and pullMails() from edwekkpmgindex@gmail.com.
 
-q// why do duplicates get in to sheet 2?
-q// what scripts are trying to clean the dupes. 
+currently sheet 3 is being cleaned by cristianindexalerts@gmail.com
 
