@@ -25,9 +25,9 @@ Fails:
  - 702 Flux Data
 - Test initial bmails against the sales person (Denis)
 
-Metrics
+Metrics:
 - Begin coverage within 48 hours, first possible events within 72 hrs
-Fails
+Fails:
 - Longer duration between user set up and live coverage
 
 3. Reporting and Customer Success
@@ -35,9 +35,9 @@ Fails
 - Set up 921 AutoG Reporting for weekly reports ready for first Sunday Evening
 - After 4 weeks run a data report using 911 Timeseries Data
 
-Metrics
+Metrics:
 - Reporting live by first Sunday
-Fails
+Fails:
 - Do not manage to get user to enter sufficient data
 - Do not speak to the user within the first month
 
