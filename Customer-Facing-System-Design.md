@@ -9,6 +9,7 @@ User journey & corresponding systems:
 
 Metrics:
 - Have contacts set up and visible within 24 hours
+
 Fails:
  - Lack of understanding on how to operate the system, how to enter accounts, what to expect
 
@@ -27,6 +28,7 @@ Fails:
 
 Metrics:
 - Begin coverage within 48 hours, first possible events within 72 hrs
+
 Fails:
 - Longer duration between user set up and live coverage
 
@@ -37,6 +39,7 @@ Fails:
 
 Metrics:
 - Reporting live by first Sunday
+
 Fails:
 - Do not manage to get user to enter sufficient data
 - Do not speak to the user within the first month
