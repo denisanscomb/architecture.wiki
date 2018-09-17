@@ -18,8 +18,7 @@ QA then adds QA and the label and 'indexed2' which is part of the function uHop2
 
 909 backfill for 1301 is a script that retro fixed labels that hadn't been added to the archives.
 
-
-
+****Note - 16/9 we are currently archiving sent emails with 909 - backup2()
 
 
 
