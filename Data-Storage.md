@@ -20,5 +20,7 @@ QA then adds QA and the label and 'indexed2' which is part of the function uHop2
 
 ****Note - 16/9 we are currently archiving sent emails with 909 - backup2()
 
+30/10/18 - added Ghettotest which checks that all events in 1301 sheet 3 have been archived by testing to see if they are still marked with a 'no' in the archived column. Probably not fool proof....
+
 
 
