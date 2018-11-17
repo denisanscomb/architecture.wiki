@@ -9,6 +9,8 @@ testymctestface() runs a test of number of unread mails (x) against mail number 
 denistest301116@gmail.com
 cristianindexalerts@gmail.com - pullMails3 (and deduper2 every hour is there but in faint.??)
 
+groupindex7@gmail.com - pullMails3() + testymctestface()
+
 pullMails2() is run from denistest301116@gmail.com,  pullMails3() from cristianindexalerts@gmail.com and pullMails() from edwekkpmgindex@gmail.com.
 
 currently sheet 3 is being cleaned by cristianindexalerts@gmail.com running deduper2() on this sheet https://script.google.com/d/1lBgLXMlM08PXQXkE2Joj6IKeX1K1pbSaOmZqZdfUC6_wpW42G7CTrgup/edit?pli=1
