@@ -18,3 +18,10 @@ Length of a single column
 var Avals = ss.getRange("A1:A").getValues();
 var Alast = Avals.filter(String).length;
 
+dealing with Dates
+var time2 = lame.substring(pos2+9,pos2+48); // scrapes out the date
+    var dt7 = new Date(time2); // puts the date into a structured form
+    var dtform2 = dt7.valueOf(); // turns the date into milliseconds
+    if((dtform2 - sdt)>0 && (edt - dtform2)>0){ 
+
+
