@@ -25,4 +25,7 @@ var time2 = lame.substring(pos2+9,pos2+48); // scrapes out the date
     if((dtform2 - sdt)>0 && (edt - dtform2)>0){ 
 This one (todo) also works: https://script.google.com/macros/d/MVg7AzIAAEtk1ZsklUBKiDgLB41PovyLh/edit?uiv=2&mid=ACjPJvF927qqtqaqq6keyT0hEkjr3cVsYmP-3OjbJRdof7UehF9-Vcum24NHRRIy6MUynSxIKymDe1jO4NoPE446-jZcuGdqv7iDiSUxhOxRkT_H-7KKLerAs7cbj-cuDy1mcn0AGg3qm0E
 
+UI pop-up
+SpreadsheetApp.getUi().alert("No URLs on record")
+
 
