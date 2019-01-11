@@ -28,4 +28,11 @@ This one (todo) also works: https://script.google.com/macros/d/MVg7AzIAAEtk1Zskl
 UI pop-up
 SpreadsheetApp.getUi().alert("No URLs on record")
 
-
+Add a button:
+function onOpen(){  
+var ui = SpreadsheetApp.getUi();
+      ui.createMenu("Index")
+       .addItem("1 Call Events", "pEv")
+       .addItem("2 Write Event ID", "eventQA2")
+       .addToUi();
+}
