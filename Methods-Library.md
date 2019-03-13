@@ -6,7 +6,7 @@ Good example in 1304
 https://script.google.com/d/106uGR51P7Bakm_bHBMRE2Tg1IwK7DKi6S5WUqfvfRhOnWmsKYpgkkJSp/edit
 
 
-Cleaning dupes in a spreadsheet
+Cleaning dupes in a spreadsheet*** the .join() is necessary even with a single unit of data in the array ***
 Example in 1304
 https://script.google.com/d/106uGR51P7Bakm_bHBMRE2Tg1IwK7DKi6S5WUqfvfRhOnWmsKYpgkkJSp/edit
 
