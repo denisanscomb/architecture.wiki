@@ -43,3 +43,9 @@ var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
   var row = sheet.getCurrentCell().getRow();
   var column = sheet.getCurrentCell().getColumn();
   
+creating then printing an Array()
+**must add each variable to the array as an OBJECT:
+ var nom1 = data[i][0]; // variable set
+ var nom = [nom1]; // variable to object
+ name.push(nom) // push the object in
+ ss6.getRange(2,8,name.length,name[0].length).setValues(name); 
