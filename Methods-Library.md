@@ -36,3 +36,8 @@ var ui = SpreadsheetApp.getUi();
        .addItem("2 Write Event ID", "eventQA2")
        .addToUi();
 }
+
+Finding position on a sheet:
+
+var row = sheet.getCurrentCell().getValue();
+getRow() etc...
