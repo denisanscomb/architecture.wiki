@@ -39,5 +39,7 @@ var ui = SpreadsheetApp.getUi();
 
 Finding position on a sheet:
 
-var row = sheet.getCurrentCell().getValue();
-getRow() etc...
+var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
+  var row = sheet.getCurrentCell().getRow();
+  var column = sheet.getCurrentCell().getColumn();
+  
