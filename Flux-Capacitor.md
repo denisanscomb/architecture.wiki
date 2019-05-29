@@ -17,3 +17,4 @@ currently sheet 3 is being cleaned by cristianindexalerts@gmail.com running dedu
 
 Then  wrangler2() in 701 pushes the events from Sheet2 to Sheet3 and adds the contact's details. THIS IS HOSTED IN EDWEKKPMGINDEX@GMAIL ***
 
+The transfer() pushes events from Sheet5 where events are swept from gmails to Sheet2. 
