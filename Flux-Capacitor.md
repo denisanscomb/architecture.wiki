@@ -17,6 +17,9 @@ currently sheet 3 is being cleaned by cristianindexalerts@gmail.com running dedu
 
 Then  wrangler2() in 701 pushes the events from Sheet2 to Sheet3 and adds the contact's details. THIS IS HOSTED IN EDWEKKPMGINDEX@GMAIL ***
 
+update 1/6/19 - now driven by wrangler3() + transfer1() from denis@index.io in 701.
+This was a fix to make sure we were getting all the contacts linked to all searches - EG a facebook search would go to the first contact with facebook. 
+
 The transfer() pushes events from Sheet5 where events are swept from gmails to Sheet2. This is cron'd from denis@index.io from 701 (ie the old container).
 
 ***NOTE*** lots of the new Flux processing is driven from the OLD script sheet 701. I just switched out the sheet IDs between old flux and new. 
