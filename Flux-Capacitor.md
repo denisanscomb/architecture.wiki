@@ -35,5 +35,5 @@ sheet 2 to sheet 7 lot of heavy lifting. This is creating the  array that adds a
 
 sheet 7 to sheet 3 transfer1() in 701 by denis@index.io
 
-
+*** 24 june now all the crons are run from info@index.io
 
